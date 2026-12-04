@@ -83,5 +83,9 @@
     "messageId": "1576735475694178365",
     "nativePoll": true,
     "eventKey": "2026-12-06T09:00:00+01:00|2026-12-06T22:00:00+01:00|Sporthalle Korntal (SKO), Martin-Luther-Straße 28, Korntal, Baden Württemberg, 70825, Germany"
+  },
+  "friday:fpvkorntal:2412:2026-12-06T09:00:00+01:00|2026-12-06T22:00:00+01:00|Sporthalle Korntal (SKO), Martin-Luther-Straße 28, Korntal, Baden Württemberg, 70825, Germany": {
+    "messageId": "1578410561744535644",
+    "sha256": "a9d0154b9aff23bae64c99e1e3ee69189a1b1e64d4b205332f8f09a934cb3d65"
   }
 }
