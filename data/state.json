@@ -15,16 +15,16 @@
   "reminderMessages": {},
   "availabilityMessages": {
     "friday": {
-      "weekendKey": "2026-12-05",
-      "messageId": "1576735543872585779"
+      "weekendKey": "2026-12-12",
+      "messageId": "1579275325114683646"
     },
     "saturday": {
-      "weekendKey": "2026-12-05",
-      "messageId": "1576735544774492482"
+      "weekendKey": "2026-12-12",
+      "messageId": "1579275326771433533"
     },
     "sunday": {
-      "weekendKey": "2026-12-05",
-      "messageId": "1576735545982193887"
+      "weekendKey": "2026-12-12",
+      "messageId": "1579275327555899433"
     }
   }
 }
