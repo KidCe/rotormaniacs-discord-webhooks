@@ -1,11 +1,11 @@
 {
   "dashboard": {
     "messageId": "1537624131263008769",
-    "sha256": "a72a4c6658586a470cbbab2b6f3c7969026c45b3c8a968bc85cfde7bda22a4ed"
+    "sha256": "88e205b8d1ce92770c960af7430c7defc6486e90ea942c074a299d2d1cfe4aea"
   },
   "next": {
-    "messageId": "1578558832882487440",
-    "sha256": "27bef8d4406ba40381e903beb173539fcfc1c96e1fdf246a282eb882e9faa6b7",
-    "eventKey": "2296-1797015600-1797028200@fpvkorntal.de|Training Whoop|2026-12-11T19:00:00+01:00|2026-12-11T22:30:00+01:00|Aula Halle Korntal, Kerner Straße, Korntal-Münchingen, 70825, Germany|https://fpvkorntal.de/kalender/training-whoop-36/|False"
+    "messageId": "1581066194289426536",
+    "sha256": "e0ac21f7c820c88281baa2b8dc2948cc9d046d94575a59235c240cd348983cf4",
+    "eventKey": "2297-1797620400-1797633000@fpvkorntal.de|Training Whoop|2026-12-18T19:00:00+01:00|2026-12-18T22:30:00+01:00|Aula Halle Korntal, Kerner Straße, Korntal-Münchingen, 70825, Germany|https://fpvkorntal.de/kalender/training-whoop-37/|False"
   }
 }
